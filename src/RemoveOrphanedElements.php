@@ -31,8 +31,7 @@ class RemoveOrphanedElements extends BuildTask
     {
         $confirmMessage = '
 ==========================================================
-Please add ?confirm=1 to the url
-(or from the command line run: vendor/bin/sake tasks:remove-orphaned-elements --confirm)
+Please run: vendor/bin/sake tasks:remove-orphaned-elements --confirm
 to confirm deletion.
 ==========================================================
 ';
