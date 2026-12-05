@@ -8,11 +8,26 @@
 [![License](https://poser.pugx.org/sunnysideup/remove-orphaned-elementals/license)](https://packagist.org/packages/sunnysideup/remove-orphaned-elementals)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/remove-orphaned-elementals/d/monthly)](https://packagist.org/packages/sunnysideup/remove-orphaned-elementals)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/remove-orphaned-elementals/classes.xhtml)
+**Use at your own risk !**
+
+Get rid of a ton of orphaned records.
+
+Simply run:
+
+```shell
+vendor/bin/sake tasks:remove-orphaned-elements
+```
+
+and when you are happy, run it again with a confirm variable:
+
+```shell
+vendor/bin/sake tasks:remove-orphaned-elements --confirm
+```
+
+And you feel like a heavy weight has been lifted from your shoulders
+(or you quickly restore your last sspak from backup).
 
 ## Requirements
 
